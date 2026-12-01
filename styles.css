@@ -1,0 +1,125 @@
+/* general */
+
+h1, h2, h3, h4, p {
+    /* based on proj4 */
+    font-family: orbitron;
+    /* font-style: italic; */
+}
+
+
+/* header */
+    #header {
+        align-self: center;
+    }
+
+        #logosquare {
+            background-color: #ffffff;
+            float: left;
+            width: 150px;
+            height: 100px;
+            /* display: flex; */
+            position: absolute;
+            /* from prev web work */
+            align-content: center;
+            /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
+            margin: 5px;
+        }
+
+            #logosquaresvg {
+                /* background-color: #FF3D98; */
+                float: left;
+                width: 150px;
+                height: 100px;
+                /* display: flex; */
+                position: absolute;
+                top:0px;
+                left:0px;
+                /* try z index */
+                /* from prev web work */
+                align-content: center;
+                /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
+                /* margin: 5px; */
+            }
+
+            #mblogo {
+                width:100px;
+                margin: auto;
+                /* based on https://www.w3schools.com/css/css_margin.asp */
+                /* align-self: center; */
+                /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
+                /* float:none; */
+                display: flex;
+                justify-content: center;
+                /* based on https://stackoverflow.com/questions/114543/how-can-i-horizontally-center-an-element */
+            }
+        
+        #l {
+            float: left;
+            background-color: #FF3D98;
+            width:150px;
+            height: 100px;
+            margin: 5px;
+            /* based on https://www.w3schools.com/css/css_margin.asp */
+
+        }
+        #r {
+            float: left;
+            /* background-color: lightgray; */
+            /* width:400px; */
+            height: 100px;
+            margin: 5px;
+        }
+
+        #nav {
+            background-color: #FF3D98;
+            width:772px;
+            height: 50px;
+            display: inline-flex;
+            /* from vscode suggestions */
+            margin: 5px;
+
+        }
+
+        .navs {
+            display: flex;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+            margin: 7px;
+            /* background-color: white; */
+        }
+            #hometab {
+                background-color: white;
+            }
+
+            .arrows{
+                width: 20px;
+                /* display: flex; */
+            }
+
+            .navtext {
+                display: flex;
+            }
+    
+    #pagetitle {
+        display: flex;
+    }
+    
+        #icondiv {
+            width: 30px;
+            height: 30px;
+            background-color: #FF3D98;
+            display: flex;
+            align-content: center;
+        }
+
+            #person {
+                height: 25px;
+                /* align-content: center; */
+                margin: auto;
+            }
+        
+        #titletext {
+            font-weight: bold;
+            margin: 6px;
+        }
