@@ -12,48 +12,62 @@
     <body>
         <div id="header">
             <div id="logosquare">
-                <img id="mblogo" src="mblogo.svg">
                 <img id="logosquaresvg" src="mblogosquare.svg">
+                <img id="mblogo" src="mblogo.svg">
             </div>
-            <div id="siderect">
-                <div id="l"></div>
-                <!-- <div id="r"></div> -->
-                <img id="r"src="lines.svg">
+            <div id="rightpanels">
+                <div id="pinknlines">
+                    <img id="pink" src="rightpink.svg">
+                    <img id="lines"src="lines.svg">
+                </div>
                 <div id="nav">
                     <div class="navs" id="hometab">
                         <img class="arrows" src="arrowsmall.svg">
                         <p class="navtext" >home</p>
                     </div>
-                    <div class="navs">
+                    <div class="navs" >
                         <img class="arrows" src="arrowsmallwhite.svg">
-                        <p class="navtext" >characters</p>
+                        <p class="navtextother">characters</p>
                     </div>
                     <div class="navs">
                         <img class="arrows" src="arrowsmallwhite.svg">
-                        <p class="navtext" >contact</p>
+                        <p class="navtextother" >contact</p>
                     </div>
                 </div>
             </div>
+        <!-- end of header -->
         </div>
 
-        <div id="pagetitle">
-            <div id="icondiv">
-                <img id="person" src="person.png">
-            </div>
-            <p id="titletext">character portfolio</p>
-        </div>
-        
-        <div id="sections">
-            <div id="rbw">
-                <div class="title">
-                    <img src="rbw.svg">
+        <div id="content">
+
+            <div id="pagetitle">
+                <div id="icondiv">
+                    <img id="person" src="person.png">
                 </div>
-                <div id="rbwbg">
-                    <img src="rbwbgtop">
-                    <div id="rbwbgbottom"></div>
-                </div>
+                <p id="titletext">character portfolio</p>
             </div>
-        </div>
+            
+            <div id="sections">
+                <div id="rbw">
+                    <div id="rbwcharacterbox">
+                        <div id="satabox" class="charbox">
+                            <img id="sata" class="char" src="sata.png">
+                            <img id="satalogo" class="logo" src="satalogo.svg">
+                        </div>
+                        <div id="databox" class="charbox">
+                            <img id="data" class="char" src="data.png">
+                            <img id="datalogo" class="logo" src="datalogo.svg">
+                        </div>
+                        <img id="rbwlogo" class="serieslogo" src="rbwlogo.svg">
+                        
+                    </div>
+                </div>
+                <!-- <img id="rbwbg" src="rbwbg.svg"> -->
+            </div>
+
+        <!-- end of content -->
+        </div> 
+
         
     </body>
 </html>

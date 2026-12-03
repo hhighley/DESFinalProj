@@ -9,27 +9,34 @@ h1, h2, h3, h4, p {
 
 /* header */
     #header {
-        align-self: center;
+        display: flex;
+        justify-self: center;
+        width: 1043px;
+        height: 175px;
+        position: relative;
+        /* based on https://www.w3schools.com/css/css_position.asp */
     }
 
         #logosquare {
-            background-color: #ffffff;
-            float: left;
-            width: 150px;
+            /* background-color: #ffffff; */
+            /* float: left; */
+            /* width: 150px; */
             height: 100px;
             /* display: flex; */
-            position: absolute;
+            /* position: relative; */
+            /* top:0px; */
+            /* left:0px; */
             /* from prev web work */
-            align-content: center;
+            /* align-content: center; */
             /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
-            margin: 5px;
+            /* margin: 5px; */
         }
 
             #logosquaresvg {
                 /* background-color: #FF3D98; */
                 float: left;
-                width: 150px;
-                height: 100px;
+                /* width: 125px; */
+                height: 155px;
                 /* display: flex; */
                 position: absolute;
                 top:0px;
@@ -42,84 +49,187 @@ h1, h2, h3, h4, p {
             }
 
             #mblogo {
-                width:100px;
-                margin: auto;
+                width:130px;
+                top:20px;
+                left: 32px;
+                /* margin: auto; */
                 /* based on https://www.w3schools.com/css/css_margin.asp */
                 /* align-self: center; */
                 /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
                 /* float:none; */
-                display: flex;
-                justify-content: center;
+                /* display: flex; */
+                /* justify-content: center; */
+                position: relative;
                 /* based on https://stackoverflow.com/questions/114543/how-can-i-horizontally-center-an-element */
             }
         
-        #l {
-            float: left;
-            background-color: #FF3D98;
-            width:150px;
-            height: 100px;
-            margin: 5px;
-            /* based on https://www.w3schools.com/css/css_margin.asp */
-
-        }
-        #r {
-            float: left;
-            /* background-color: lightgray; */
-            /* width:400px; */
-            height: 100px;
-            margin: 5px;
+        #rightpanels {
         }
 
-        #nav {
-            background-color: #FF3D98;
-            width:772px;
-            height: 50px;
-            display: inline-flex;
-            /* from vscode suggestions */
-            margin: 5px;
-
-        }
-
-        .navs {
-            display: flex;
-            width: 100px;
-            display: flex;
-            justify-content: center;
-            margin: 7px;
-            /* background-color: white; */
-        }
-            #hometab {
-                background-color: white;
-            }
-
-            .arrows{
-                width: 20px;
-                /* display: flex; */
-            }
-
-            .navtext {
-                display: flex;
-            }
-    
-    #pagetitle {
-        display: flex;
-    }
-    
-        #icondiv {
-            width: 30px;
-            height: 30px;
-            background-color: #FF3D98;
-            display: flex;
-            align-content: center;
-        }
-
-            #person {
-                height: 25px;
-                /* align-content: center; */
-                margin: auto;
+            #pinknlines {
+                width: 500px;
             }
         
-        #titletext {
-            font-weight: bold;
-            margin: 6px;
+                #pink {
+                    /* background-color: #FF3D98; */
+                    /* width:125px; */
+                    height: 106px;
+                    /* margin: 5px; */
+                    
+
+                    position: absolute;
+                    top: 0px;
+                    left: 198px;
+
+                    /* transform: scale(-1,1); */
+                    
+                    /* based on https://www.w3schools.com/css/css_margin.asp */
+                }
+                #lines {
+                    /* background-color: lightgray; */
+                    /* width:400px; */
+                    height: 106px;
+                    /* margin: 5px; */
+
+                    position: absolute;
+                    top: 0px;
+                    left: 398px;
+                }
+
+            #nav {
+                background-color: #FF3D98;
+                width:848px;
+                height: 45px;
+                display: inline-flex;
+                /* from vscode suggestions */
+                /* margin: 5px; */
+
+                position: absolute;
+                top: 110px;
+                left: 198px;
+            }
+
+                .navs {
+                    width: 130px;
+                    justify-content: center;
+                    margin: 7px;
+                    /* background-color: white; */
+                }
+                    #hometab {
+                        background-color: white;
+                        width: 90px;
+                    }
+
+                    
+                    .arrows{
+                        width: 20px;
+                        position: relative;
+                        top:4px;
+                        left: 4px;
+                    }
+                    
+                    .navtext {
+                        /* color: #FF3D98; */
+                        position: relative;
+                        top:-31px;
+                        left: 28px;
+                    }
+                    
+                    .navtextother {
+                        color: white;
+                        position: relative;
+                        top:-31px;
+                        left: 28px;
+                    }
+                    
+        #content {
+            width: 970px;
+            justify-self: center;
+            position: relative;
+            align-content: center;
         }
+            #pagetitle {
+                display: flex;
+            }
+        
+                #icondiv {
+                    width: 30px;
+                    height: 30px;
+                    background-color: #FF3D98;
+                    display: flex;
+                    align-content: center;
+                }
+
+                    #person {
+                        height: 25px;
+                        /* align-content: center; */
+                        margin: auto;
+                    }
+                
+                #titletext {
+                    font-weight: bold;
+                    margin: 6px;
+                }
+
+            
+            
+            #rbw {
+                width: 970px;
+                height: 310px;
+                background-image: url("rbwbg.svg");
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-size: contain;
+                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
+
+                display: grid;
+                grid-template-columns: auto auto;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                align-content: center;
+                /* ^^^ aligns vertically */
+                justify-content: center;
+                /* ^^^ aligns horizontally */
+                /* based on https://www.w3schools.com/css/css_align.asp */
+            }
+
+            #rbwcharacterbox{
+                display: grid;
+                grid-template-columns: auto auto;
+                column-gap: 40px;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                display: flex;
+            }
+
+            .charbox{
+                display: grid;
+                grid-template-columns: auto;
+                /* align-items: center; */
+                /* justify-content: center; */
+            }
+            
+
+            
+            #rbwbg {
+                width: 1043px;
+            }
+
+
+            
+            .char {
+                height: 180px;
+                margin: 5px;
+            }
+            
+            .logo{
+                width: 80px;
+                margin: 5px;
+            }
+
+            #rbwlogo {
+                position: absolute;
+                top: 40px;
+                left: 20px;
+                width: 150px;
+            }
+            
+            
