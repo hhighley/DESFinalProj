@@ -7,6 +7,10 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+        <title>Mothball Studios</title>
+        <!-- based on https://www.w3schools.com/html/html_page_title.asp -->
+
     </head>
 
     <body>
@@ -25,10 +29,10 @@
                         <img class="arrows" src="arrowsmall.svg">
                         <p class="navtext" >home</p>
                     </div>
-                    <div class="navs" >
+                    <a href=""><div class="navs">
                         <img class="arrows" src="arrowsmallwhite.svg">
                         <p class="navtextother">characters</p>
-                    </div>
+                    </div></a>
                     <div class="navs">
                         <img class="arrows" src="arrowsmallwhite.svg">
                         <p class="navtextother" >contact</p>
@@ -46,28 +50,95 @@
                 </div>
                 <p id="titletext">character portfolio</p>
             </div>
+
+            <!-- <div class="spacer"></div> -->
+
             
             <div id="sections">
+                <!-- rbw -->
                 <div id="rbw">
-                    <div id="rbwcharacterbox">
+                    <div id="rbwcharacterbox" class="uppercharbox">
+                        <img id="rbwlogo" class="serieslogo" src="rbwlogo.svg">
                         <div id="satabox" class="charbox">
-                            <img id="sata" class="char" src="sata.png">
-                            <img id="satalogo" class="logo" src="satalogo.svg">
+                            
+                            <a href="sata.html"><img id="sata" class="char" src="sata.png"></a>
+                            <!-- based on https://www.w3schools.com/html/tryit.asp?filename=tryhtml_links_image -->
+                            <a href="sata.html"><img id="satalogo" class="logo" src="satalogo.svg"></a>
+                            </a>
                         </div>
                         <div id="databox" class="charbox">
-                            <img id="data" class="char" src="data.png">
-                            <img id="datalogo" class="logo" src="datalogo.svg">
+                            <a href="data.html"><img id="data" class="char" src="data.png"></a>
+                            <a href="data.html"><img id="datalogo" class="logo" src="datalogo.svg"></a>
                         </div>
-                        <img id="rbwlogo" class="serieslogo" src="rbwlogo.svg">
+                        <div id="smmbox" class="charbox">
+                            <img id="smm" class="char" src="smm.svg">
+                            <img id="smmlogo" class="logo" src="smmlogo.svg">
+                        </div>
                         
                     </div>
                 </div>
-                <!-- <img id="rbwbg" src="rbwbg.svg"> -->
-            </div>
+                <!-- end of RBW -->
+
+                <div class="spacer"></div>
+
+                <!-- galacton -->
+                <div id="galacton">
+                    <div id="glccharacterbox" class="uppercharbox">
+                        <img id="glclogo" class="serieslogo" src="GLlogolight.svg">
+                        <div id="diabox" class="charbox">
+                            <img id="diabolica" class="char" src="diabolica.png">
+                            <img id="diablogo" class="logo" src="diablogo.svg">
+                        </div>
+                        <div id="calbox" class="charbox">
+                            <img id="callihi" class="char" src="callihi.svg">
+                            <img id="calllogo" class="logo" src="calllogo.svg">
+                        </div>
+                        <div id="milbox" class="charbox">
+                            <img id="milli" class="char" src="milli.svg">
+                            <img id="milllogo" class="logo" src="milllogo.svg">
+                        </div>
+                        <div id="advbox" class="charbox">
+                            <img id="advinia" class="char" src="advinia.svg">
+                            <img id="advlogo" class="logo" src="advlogo.svg">
+                        </div>
+                        
+                    </div>
+                </div>
+                <!-- end of galacton -->
+
+                <div class="spacer"></div>
+
+                <!-- misc -->
+                <div id="misc">
+                    <div id="misccharacterbox" class="uppercharbox">
+                        <img id="misclogo" class="serieslogo" src="miscellaneous.svg">
+                        <div id="andybox" class="charbox">
+                            <img id="andy" class="char" src="andy.png">
+                            <img id="diablogo" class="logo" src="diablogo.svg">
+                        </div>
+                        <div id="bowbox" class="charbox">
+                            <img id="bowbug" class="char" src="bowbug.svg">
+                            <img id="calllogo" class="logo" src="calllogo.svg">
+                        </div>
+                        <div id="sabbox" class="charbox">
+                            <img id="sab" class="char" src="sab.png">
+                            <img id="cathodelogo" class="logo" src="sablogo.svg">
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+                <!-- end of galacton -->
 
         <!-- end of content -->
         </div> 
 
         
     </body>
+
+    <footer class="footer">
+        <p>A Mothball Studios Production - Copyright 20XX</p>
+    </footer>
+
+
 </html>

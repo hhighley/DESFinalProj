@@ -129,7 +129,7 @@ h1, h2, h3, h4, p {
                     }
                     
                     .navtext {
-                        /* color: #FF3D98; */
+                        color: #FF3D98;
                         position: relative;
                         top:-31px;
                         left: 28px;
@@ -190,21 +190,31 @@ h1, h2, h3, h4, p {
                 justify-content: center;
                 /* ^^^ aligns horizontally */
                 /* based on https://www.w3schools.com/css/css_align.asp */
+
+                overflow-x: scroll;
+                /* overflow-y: hidden; */
+                /* position: relative; */
+                /* based on https://stackoverflow.com/questions/25313186/how-can-i-make-a-div-scroll-horizontally */
             }
 
-            #rbwcharacterbox{
+            .uppercharbox{
                 display: grid;
                 grid-template-columns: auto auto;
                 column-gap: 40px;
                 /* based on https://www.w3schools.com/css/css_grid.asp */
                 display: flex;
+
+                overflow-x: scroll;
+                overflow-y: scroll;
+
+
             }
 
             .charbox{
                 display: grid;
                 grid-template-columns: auto;
-                /* align-items: center; */
-                /* justify-content: center; */
+                place-items: center;
+                /* based on https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/place-items */
             }
             
 
@@ -223,13 +233,68 @@ h1, h2, h3, h4, p {
             .logo{
                 width: 80px;
                 margin: 5px;
+                display: grid;
+                /* align-content: center; */
+                justify-content: center;
+
             }
 
-            #rbwlogo {
-                position: absolute;
-                top: 40px;
-                left: 20px;
-                width: 150px;
+            .serieslogo {
+                position: relative;
+                /* top: 40px;
+                left: 20px; */
+                width: 180px;
             }
+
+        .spacer {
+            height:40px;
+        }
             
-            
+        /* galacton not shared */
+
+        #galacton {
+                width: 970px;
+                height: 310px;
+                background-image: url("galactonbg.svg");
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-size: contain;
+                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
+
+                display: grid;
+                grid-template-columns: auto auto;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                align-content: center;
+                /* ^^^ aligns vertically */
+                justify-content: center;
+                /* ^^^ aligns horizontally */
+                /* based on https://www.w3schools.com/css/css_align.asp */
+            }
+
+        /* misc not shared */
+
+        #misc {
+                width: 970px;
+                height: 310px;
+                background-image: url("miscbg.svg");
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-size: contain;
+                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
+
+                display: grid;
+                grid-template-columns: auto auto;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                align-content: center;
+                /* ^^^ aligns vertically */
+                justify-content: center;
+                /* ^^^ aligns horizontally */
+                /* based on https://www.w3schools.com/css/css_align.asp */
+            }
+
+    .footer {
+        font-family: orbitron;
+        font-weight: bold;
+        color: gray;
+        place-items: center;
+    }

@@ -1,0 +1,380 @@
+/* general */
+
+h1, h2, h3, h4, p, li {
+    /* based on proj4 */
+    font-family: orbitron;
+    /* font-style: italic; */
+}
+
+
+/* header */
+    #header {
+        display: flex;
+        justify-self: center;
+        width: 1043px;
+        height: 175px;
+        position: relative;
+        /* based on https://www.w3schools.com/css/css_position.asp */
+    }
+
+        #logosquare {
+            /* background-color: #ffffff; */
+            /* float: left; */
+            /* width: 150px; */
+            height: 100px;
+            /* display: flex; */
+            /* position: relative; */
+            /* top:0px; */
+            /* left:0px; */
+            /* from prev web work */
+            /* align-content: center; */
+            /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
+            /* margin: 5px; */
+        }
+
+            #logosquaresvg {
+                /* background-color: #FF3D98; */
+                float: left;
+                /* width: 125px; */
+                height: 155px;
+                /* display: flex; */
+                position: absolute;
+                top:0px;
+                left:0px;
+                /* try z index */
+                /* from prev web work */
+                align-content: center;
+                /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
+                /* margin: 5px; */
+            }
+
+            #mblogo {
+                width:130px;
+                top:20px;
+                left: 32px;
+                /* margin: auto; */
+                /* based on https://www.w3schools.com/css/css_margin.asp */
+                /* align-self: center; */
+                /* based on https://stackoverflow.com/questions/6810031/css-center-element-within-a-div-element */
+                /* float:none; */
+                /* display: flex; */
+                /* justify-content: center; */
+                position: relative;
+                /* based on https://stackoverflow.com/questions/114543/how-can-i-horizontally-center-an-element */
+            }
+        
+        #rightpanels {
+        }
+
+            #pinknlines {
+                width: 500px;
+            }
+        
+                #pink {
+                    /* background-color: #FF3D98; */
+                    /* width:125px; */
+                    height: 106px;
+                    /* margin: 5px; */
+                    
+
+                    position: absolute;
+                    top: 0px;
+                    left: 198px;
+
+                    /* transform: scale(-1,1); */
+                    
+                    /* based on https://www.w3schools.com/css/css_margin.asp */
+                }
+                #lines {
+                    /* background-color: lightgray; */
+                    /* width:400px; */
+                    height: 106px;
+                    /* margin: 5px; */
+
+                    position: absolute;
+                    top: 0px;
+                    left: 398px;
+                }
+
+            #nav {
+                background-color: #FF3D98;
+                width:848px;
+                height: 45px;
+                display: inline-flex;
+                /* from vscode suggestions */
+                /* margin: 5px; */
+
+                position: absolute;
+                top: 110px;
+                left: 198px;
+            }
+
+                .navs {
+                    width: 130px;
+                    justify-content: center;
+                    margin: 7px;
+                    /* background-color: white; */
+                }
+                    #hometab {
+                            /* background-color: white; */
+                            width: 90px;
+                        }    
+                    #chartab {
+                        background-color: white;
+                        width: 130px;
+                    }
+
+                    
+                    .arrows{
+                        width: 20px;
+                        position: relative;
+                        top:4px;
+                        left: 4px;
+                    }
+                    
+                    .navtext {
+                        color: #FF3D98;
+                        position: relative;
+                        top:-31px;
+                        left: 28px;
+                    }
+                    
+                    .navtextother {
+                        color: white;
+                        position: relative;
+                        top:-31px;
+                        left: 28px;
+                    }
+                    
+        #content {
+            width: 970px;
+            justify-self: center;
+            position: relative;
+            align-content: center;
+        }
+            #pagetitle {
+                display: flex;
+                
+            }
+        
+                #icondiv {
+                    width: 30px;
+                    height: 30px;
+                    background-color: #FF3D98;
+                    display: flex;
+                    align-content: center;
+                    margin: 2px;
+                }
+
+                    #person {
+                        height: 25px;
+                        /* align-content: center; */
+                        margin: auto;
+                    }
+
+                    #titlearrow {
+                        width: 20px;
+                        margin: auto;
+
+                    }
+                
+                #titletext {
+                    font-weight: bold;
+                    margin: 6px;
+                }
+
+            
+            
+            #rbw {
+                width: 970px;
+                height: 310px;
+                background-image: url("rbwbg.svg");
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-size: contain;
+                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
+
+                display: grid;
+                grid-template-columns: auto auto;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                align-content: center;
+                /* ^^^ aligns vertically */
+                justify-content: center;
+                /* ^^^ aligns horizontally */
+                /* based on https://www.w3schools.com/css/css_align.asp */
+
+                overflow-x: scroll;
+                /* overflow-y: hidden; */
+                /* position: relative; */
+                /* based on https://stackoverflow.com/questions/25313186/how-can-i-make-a-div-scroll-horizontally */
+            }
+
+            .uppercharbox{
+                display: grid;
+                grid-template-columns: auto auto;
+                column-gap: 40px;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                display: flex;
+
+                overflow-x: scroll;
+                overflow-y: scroll;
+
+
+            }
+
+            .charbox{
+                display: grid;
+                grid-template-columns: auto;
+                place-items: center;
+                /* based on https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/place-items */
+            }
+            
+
+            
+            #rbwbg {
+                width: 1043px;
+            }
+
+
+            
+            .char {
+                height: 180px;
+                margin: 5px;
+            }
+            
+            .logo{
+                width: 80px;
+                margin: 5px;
+                display: grid;
+                /* align-content: center; */
+                justify-content: center;
+
+            }
+
+            .serieslogo {
+                position: relative;
+                /* top: 40px;
+                left: 20px; */
+                width: 180px;
+            }
+
+        .spacer {
+            height:40px;
+        }
+            
+        /* galacton not shared */
+
+        #galacton {
+                width: 970px;
+                height: 310px;
+                background-image: url("galactonbg.svg");
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-size: contain;
+                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
+
+                display: grid;
+                grid-template-columns: auto auto;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                align-content: center;
+                /* ^^^ aligns vertically */
+                justify-content: center;
+                /* ^^^ aligns horizontally */
+                /* based on https://www.w3schools.com/css/css_align.asp */
+            }
+
+        /* misc not shared */
+
+        #misc {
+                width: 970px;
+                height: 310px;
+                background-image: url("miscbg.svg");
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-size: contain;
+                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
+
+                display: grid;
+                grid-template-columns: auto auto;
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                align-content: center;
+                /* ^^^ aligns vertically */
+                justify-content: center;
+                /* ^^^ aligns horizontally */
+                /* based on https://www.w3schools.com/css/css_align.asp */
+            }
+
+            /* char description */
+            .charBGs {
+                width:900px;
+            }
+            
+                #charbg{
+                    width: 900px;
+                    /* float: left; */
+                    position: absolute;
+                    left: 0px;
+                    right:0px;
+                    place-self: center;
+
+                }
+
+                #sata {
+                    height: 500px;
+                    left: 60px;
+                    right:0px;
+                    
+                    position: relative;
+
+                }
+
+                    #sataname{
+                        position: absolute;
+                        height: 90px;
+                        left: 400px;
+                        top:150px;
+                    }
+
+                    #sataname{
+                        position: absolute;
+                        height: 90px;
+                        left: 400px;
+                        top:150px;
+                    }
+
+                    #desc {
+                        position: absolute;
+                        height: 90px;
+                        left: 320px;
+                        top:250px;
+                        color: white;
+                        font-weight: 500;
+                    }
+
+                    ul{
+                        list-style-type: square;
+                        /* based on https://www.w3schools.com/css/css_list.asp */
+                        position: absolute;
+                        height: 90px;
+                        left: 320px;
+                        top:360px;
+                        color: white;
+                        font-weight: 500;
+                    }
+
+                    li {
+                        font-family: orbitron;
+                        color: white;
+                        font-weight: 500;
+                    }
+
+                    
+
+
+    
+    .footer {
+        font-family: orbitron;
+        font-weight: bold;
+        color: gray;
+        place-items: center;
+    }
