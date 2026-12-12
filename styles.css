@@ -1,10 +1,92 @@
 /* general */
 
+/* header */
+
+
+
+@media screen and (min-width:1080px) and (max-width: 9999px) {
+    #header {
+        width: 100%;
+        /* based on https://stackoverflow.com/questions/11796297/div-show-hide-media-query */
+    }
+}
+
+@media screen and (min-width:0px) and (max-width: 1080px) {
+    #header {
+        visibility: hidden;
+        height: 1%;
+    }
+    
+}
+
+/* next */
+
+@media screen and (min-width:1080px) and (max-width: 9999px) {
+    #header2 {
+        display: none;
+        visibility: hidden;
+        /* based on https://stackoverflow.com/questions/11796297/div-show-hide-media-query */
+    }
+}
+
+@media screen and (min-width:0px) and (max-width: 1080px) {
+    #header2 {
+        width:100%;
+    }
+
+    #rbw {
+        width:100%;
+    }
+}
+
+#header2 {
+    background-color: #FF3D98;
+    position: fixed;
+    z-index: 999;
+    /* display: block; */
+    display: grid;
+    /* gap: 90px 30px; */
+    height: 70px;
+    margin: -10px;
+}
+
+#navs2 {
+    display: flex;
+    column-gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+#smallmblogo {
+    margin: auto;
+    height: 40px;
+}
+
+
+
+#navs2 > a {
+    /* based on https://stackoverflow.com/questions/68510590/css-how-do-you-select-all-elements-of-certain-type-within-a-div */
+    float: left;
+    color: white;
+}
+
+
+#headerbg {
+    background-color: #FF3D98;
+    width: 100%;
+    height: 70px;
+
+}
+
 h1, h2, h3, h4, p {
     /* based on proj4 */
     font-family: orbitron;
     /* font-style: italic; */
 }
+
+a {
+    text-decoration: none;
+}  
 
 
 /* header */
@@ -115,6 +197,8 @@ h1, h2, h3, h4, p {
                     margin: 7px;
                     /* background-color: white; */
                 }
+
+                
                     #hometab {
                         background-color: white;
                         width: 90px;
@@ -143,7 +227,7 @@ h1, h2, h3, h4, p {
                     }
                     
         #content {
-            width: 970px;
+            width: 90%;
             justify-self: center;
             position: relative;
             align-content: center;
@@ -174,25 +258,28 @@ h1, h2, h3, h4, p {
             
             
             #rbw {
-                width: 970px;
+                width: 100%;
                 height: 310px;
                 background-image: url("rbwbg.svg");
                 /* based on https://www.w3schools.com/css/css_grid.asp */
                 /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-repeat: repeat-x;
                 background-size: contain;
+                /* based on https://www.w3schools.com/cssref/css3_pr_background-size.php */
+                background-color: #0A4A7E;
                 /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
 
                 display: grid;
-                grid-template-columns: auto auto;
+                /* grid-template-columns: auto auto; */
                 /* based on https://www.w3schools.com/css/css_grid.asp */
-                align-content: center;
+                /* align-content: center; */
                 /* ^^^ aligns vertically */
                 justify-content: center;
                 /* ^^^ aligns horizontally */
                 /* based on https://www.w3schools.com/css/css_align.asp */
 
-                overflow-x: scroll;
-                /* overflow-y: hidden; */
+                /* overflow-x: scroll; */
+                /* overflow-y: scroll; */
                 /* position: relative; */
                 /* based on https://stackoverflow.com/questions/25313186/how-can-i-make-a-div-scroll-horizontally */
             }
@@ -205,8 +292,7 @@ h1, h2, h3, h4, p {
                 display: flex;
 
                 overflow-x: scroll;
-                overflow-y: scroll;
-
+                overflow-y: hidden;
 
             }
 
@@ -215,6 +301,7 @@ h1, h2, h3, h4, p {
                 grid-template-columns: auto;
                 place-items: center;
                 /* based on https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/place-items */
+
             }
             
 
@@ -253,18 +340,21 @@ h1, h2, h3, h4, p {
         /* galacton not shared */
 
         #galacton {
-                width: 970px;
+                width: 100%;
                 height: 310px;
                 background-image: url("galactonbg.svg");
                 /* based on https://www.w3schools.com/css/css_grid.asp */
                 /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-repeat: repeat-x;
                 background-size: contain;
+                /* based on https://www.w3schools.com/cssref/css3_pr_background-size.php */
+                background-color: #4B2B5A;
                 /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
 
                 display: grid;
-                grid-template-columns: auto auto;
+                /* grid-template-columns: auto auto; */
                 /* based on https://www.w3schools.com/css/css_grid.asp */
-                align-content: center;
+                /* align-content: center; */
                 /* ^^^ aligns vertically */
                 justify-content: center;
                 /* ^^^ aligns horizontally */
@@ -274,22 +364,23 @@ h1, h2, h3, h4, p {
         /* misc not shared */
 
         #misc {
-                width: 970px;
+                width: 100%;
                 height: 310px;
                 background-image: url("miscbg.svg");
                 /* based on https://www.w3schools.com/css/css_grid.asp */
                 /* and https://www.w3schools.com/cssref/pr_background-image.php */
+                background-repeat: repeat-x;
                 background-size: contain;
-                /* based on https://stackoverflow.com/questions/8200204/fit-background-image-to-div */
-
-                display: grid;
-                grid-template-columns: auto auto;
-                /* based on https://www.w3schools.com/css/css_grid.asp */
-                align-content: center;
-                /* ^^^ aligns vertically */
-                justify-content: center;
+                /* based on https://www.w3schools.com/cssref/css3_pr_background-size.php */
+                background-color: white;
                 /* ^^^ aligns horizontally */
                 /* based on https://www.w3schools.com/css/css_align.asp */
+                display: grid;
+                /* grid-template-columns: auto auto; */
+                /* based on https://www.w3schools.com/css/css_grid.asp */
+                /* align-content: center; */
+                /* ^^^ aligns vertically */
+                justify-content: center;
             }
 
     .footer {

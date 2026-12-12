@@ -14,10 +14,21 @@
     </head>
 
     <body>
+        <!-- <img src="charbg.png" id="charbg"></img> -->
+        <div id="header2">
+            <div id="navs2">
+                <a class="nav2s" href="index.html"><img id="smallmblogo" src="mblogologo.svg"></a>
+                <a class="nav2s" href="index.html"><p>home</p></a>
+                <a class="nav2s" href="index.html"><p>characters</p></a>
+                <a class="nav2s" href="mailto:contact@lehigh.edu"><p>contact</p></a>
+            </div>
+            <!-- <div id="headerbg"></div> -->
+            
+        </div>
         <div id="header">
             <div id="logosquare">
                 <img id="logosquaresvg" src="mblogosquare.svg">
-                <img id="mblogo" src="mblogo.svg">
+                <a href="index.html"><img id="mblogo" src="mblogo.svg"></a>
             </div>
             <div id="rightpanels">
                 <div id="pinknlines">
@@ -28,16 +39,16 @@
                     <div class="navs" id="hometab">
                         <img class="arrows" src="arrowsmallwhite.svg">
                         <!-- <img class="arrows" src="arrowsmall.svg"> -->
-                        <p class="navtextother" >home</p>
+                        <a href="index.html"><p class="navtextother" >home</p></a>
                     </div>
                     <div class="navs" id="chartab" rel="sata.html" >
                         <img class="arrows" src="arrowsmall.svg">
                         <!-- <img class="arrows" src="arrowsmallwhite.svg"> -->
-                        <p class="navtext">characters</p>
+                        <a href="index.html"><p class="navtext">characters</p></a>
                     </div>
                     <div class="navs">
                         <img class="arrows" src="arrowsmallwhite.svg">
-                        <p class="navtextother" >contact</p>
+                        <a href="mailto:contact@lehigh.edu"><p class="navtextother" >contact</p></a>
                     </div>
                 </div>
             </div>
@@ -59,16 +70,18 @@
 
             <div class="spacer"></div>
 
+
+            <img src="2arrows.svg" id="twoarrows"></img>
+
             
-            <div id="sections" class="charBGs">
+            <!-- <div id="sections" class="charBGs"> -->
                 <div id="datalayer">
-                    <img src="charbg.png" id="charbg"></img>
                     <img src="sata.png" id="sata"></img>
-                    <p id="desc">
-                        Devilish singing celebrity, one half of the pop duo SATA&DATA. The charismatic one; charms their fanbase to carry out SATA&DATA's dastardly schemes.
-                        <br></br>
+                    <div id="desc">
+                        <img src="satalogo.svg" id="sataname"></img>
+                        <p>Devilish singing celebrity, one half of the pop duo SATA&DATA. The charismatic one; charms their fanbase to carry out SATA&DATA's dastardly schemes.</p>
                         <!-- based on https://www.w3schools.com/html/html_paragraphs.asp -->
-                        <p1>info</p1>
+                        <p>info</p>
                         <!-- <br></br> -->
                         <ul>
                             <li>Favorite color: Orange</li>
@@ -76,14 +89,13 @@
                             <li>Created: Jan 2025</li>
                         </ul>
                         <!-- based on https://www.w3schools.com/tags/tag_ul.asp -->
-                    </p>
-                    <img src="satalogo.svg" id="sataname"></img>
+                    </div>
                     
                 </div>
-            </div> 
-
-        <!-- end of content -->
-
+            <!-- </div>  -->
+            
+            <!-- end of content -->
+            
         
     </body>
 
